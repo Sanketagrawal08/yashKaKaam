@@ -1,4 +1,4 @@
-import vector5 from "../assets/vector5.png"
+import vector5 from "../assets/Vector5.png"
 import vector6 from "../assets/Vector6.png";
 import a1 from "../assets/a1.png";
 import a2 from "../assets/a2.png";
